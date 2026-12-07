@@ -1,20 +1,22 @@
-### Hi, I'm Kirill Loginov!
+### Hi, I'm Kirill Login (@solotounicorn)
 
-[<img src="https://cdn-icons-png.flaticon.com/512/3468/3468081.png" width="200" align="right">](https://loginov.ai)
+Senior Distributed Systems & AI Engineer (12+ years shipping production backend systems, real-time infrastructure, and deterministic multi-agent workflows). I build free interactive engineering tools and share real architecture teardowns in public.
 
-I am and have been a tech innovator and developer since 2016. My work spans across various cutting-edge technologies, including AI solutions and blockchain development. My contributions are aimed at creating impactful, data-driven solutions that drive innovation.
+---
 
-I specialize in developing AI-powered solutions to optimize business processes, designing and deploying smart contracts for decentralized applications, and building neural networks for machine learning projects.
+### Free Open Educational & Open-Source Projects
 
-File issues and pull requests in any of the projects I participate in. Contact me via email at [hello@loginov.ai](mailto:hello@loginov.ai) or connect with me on [LinkedIn](https://www.linkedin.com/in/loginov-kirill/), [Twitter](https://twitter.com/solotounicorn).
+- **[SystemBlocks.dev](https://systemblocks.dev)** (100% Free, Zero Login, Zero Ads): **137 live 60fps interactive browser simulations** for learning System Design, Distributed Systems, Database Internals, and AI Engineering visually instead of reading static text walls.
+  - Distributed Consensus & Data: [Raft Consensus](https://systemblocks.dev/learn/raft-consensus) · [B-Tree Indexing](https://systemblocks.dev/learn/b-tree) · [LSM-Tree & MemTable](https://systemblocks.dev/learn/lsm-tree) · [CAP Theorem](https://systemblocks.dev/learn/cap-theorem) · [Consistent Hashing](https://systemblocks.dev/learn/consistent-hashing) · [Transactional Outbox](https://systemblocks.dev/learn/transactional-outbox) · [CDC Debezium](https://systemblocks.dev/learn/cdc-debezium)
+  - AI Systems Engineering (29 Labs): [RAG Pipeline](https://systemblocks.dev/learn/rag-pipeline) · [Hybrid Search & Reranking](https://systemblocks.dev/learn/hybrid-search) · [GraphRAG](https://systemblocks.dev/learn/graph-rag) · [HNSW Vector Index](https://systemblocks.dev/learn/vector-indexing) · [Agentic ReAct](https://systemblocks.dev/learn/agent-react) · [Agent Swarm](https://systemblocks.dev/learn/agent-swarm) · [Speculative Decoding](https://systemblocks.dev/learn/speculative-decoding) · [Semantic Cache](https://systemblocks.dev/learn/semantic-cache)
+- **[Antigravity Remote](https://github.com/loginov-kirill/antigravity-remote)** (MIT): Native SwiftUI iOS, Apple Watch, and macOS Dynamic Island HUD companion for Google Antigravity with live SSE streaming and 1-tap tool approvals.
 
-Everything about me and my projects is available on [my website](https://loginov.ai).
+---
 
-Founder & Tech Lead | AI Engineer | Blockchain Developer | Innovation Enthusiast
+### Follow the Build & Connect
 
-
-## The main thing is consistency
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=loginov-kirill&theme=dark" width="400" />
-  <a href="https://leetcode.com/loginov-kirill/"><img src="https://leetcard.jacoblin.cool/loginov-kirill?theme=dark" width="400" /></a>
-</div>
+- **X / Twitter**: [@solotounicorn](https://x.com/solotounicorn) (daily distributed systems, AI agent architecture, and solo founder engineering notes)
+- **Threads**: [@solotounicorn](https://www.threads.com/@solotounicorn)
+- **LinkedIn**: [linkedin.com/in/loginov-kirill](https://www.linkedin.com/in/loginov-kirill/)
+- **Instagram**: [@solotounicorn](https://www.instagram.com/solotounicorn/)
+- **Website & Architecture Notes**: [solotounicorn.com](https://solotounicorn.com)
